@@ -1,0 +1,65 @@
+html{
+    box-sizing: border-box;
+    font-size: 10px;
+}
+*
+,*::after
+,*::before{
+    box-sizing: inherit;
+}
+body{
+    line-height: 1.5;
+    font-size: 1.6rem;
+}
+/*
+===============
+  helper class
+===============
+*/
+/*
+===============
+  reset style
+===============
+*/
+a{
+    text-decoration: none;
+}
+.container{
+    max-width: 120rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+.nav__icon{
+    width: 2rem;
+    height: 2rem;
+}
+.header{
+    padding: 1rem;
+}
+.nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.nav__icon{
+
+}
+.manu{
+display: flex;
+gap: 2rem;
+}
+.menu__item{
+
+}
+.menu__link{
+
+}
+.header__links{
+
+}
+.header__link{
+
+}
+.header__link{
+
+}
